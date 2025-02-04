@@ -1,3 +1,5 @@
+![](https://imgur.com/b7b8p1j)
+
 ## Guides de scénarios
 
 Coming ~~Soon~~ eventually
