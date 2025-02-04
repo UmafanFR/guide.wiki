@@ -1,4 +1,4 @@
-![guides umamusume en français](https://imgur.com/b7b8p1j)
+![guides umamusume en français](https://i.imgur.com/b7b8p1j.jpeg)
 
 ## Guides de scénarios
 
