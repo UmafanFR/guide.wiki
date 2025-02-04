@@ -6,7 +6,9 @@ Coming ~~Soon~~ eventually
 
 [Comprendre le fonctionnement des skills](https://www.notion.so/Comprendre-le-fonctionnement-des-skills-17d5f5610f1d80b3b297cd1ab77769f3?pvs=21)
 
-[Comprendre les cartes support dans Umamusume Pretty Derby](https://www.notion.so/Comprendre-les-cartes-support-dans-Umamusume-Pretty-Derby-1635f5610f1d8040bd71f9bc9c48266a?pvs=21)
+[Comment "bien" choisir les skills dans Umamusume ?](https://yamakyu.notion.site/Comment-bien-choisir-ses-skills-15fb1daa914b80d79dbbcd867ef1f245)
+
+[Comprendre les cartes support dans Umamusume](https://www.notion.so/Comprendre-les-cartes-support-dans-Umamusume-Pretty-Derby-1635f5610f1d8040bd71f9bc9c48266a?pvs=21)
 
 ## Modding
 
