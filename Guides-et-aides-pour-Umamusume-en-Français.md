@@ -1,4 +1,5 @@
 ![guides umamusume en français](https://i.imgur.com/b7b8p1j.jpeg)
+(vous pouvez nous rejoindre sur ce [serveur Discord Umamusume Francophone](https://discord.gg/SXRsAFH9JU))
 
 ## Guides de scénarios
 
