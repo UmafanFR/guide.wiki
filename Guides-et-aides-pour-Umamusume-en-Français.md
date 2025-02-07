@@ -14,7 +14,7 @@ Coming ~~Soon~~ eventually
 * [Comprendre les cartes support dans Umamusume](https://www.notion.so/Comprendre-les-cartes-support-dans-Umamusume-Pretty-Derby-1635f5610f1d8040bd71f9bc9c48266a?pvs=21)
 
 * [Champion's Meeting et League of Heroes : le PvP compétitif mensuel](https://yamakyu.notion.site/Champion-s-Meeting-et-League-of-Heroes-PvP-comp-titif-mensuel-188b1daa914b80ae916ccc21b74096c3/)
-> Ce mois-ci : League of Heroes - 16 février 2025 - Nakayama 1200m - [Aide à la préparation](https://yamakyu.notion.site/League-of-Heroes-16-F-vrier-2025-Nakayama-1200m-Sprinters-Stakes-186b1daa914b80678dd8c2fcecbbe4df/)
+→ Évènement PvP ce mois-ci : League of Heroes - 16 février 2025 - Nakayama 1200m - [Aide à la préparation](https://yamakyu.notion.site/League-of-Heroes-16-F-vrier-2025-Nakayama-1200m-Sprinters-Stakes-186b1daa914b80678dd8c2fcecbbe4df/)
 
 ## Modding
 
