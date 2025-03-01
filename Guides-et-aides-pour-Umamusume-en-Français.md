@@ -7,6 +7,8 @@ Coming ~~Soon~~ eventually
 
 ## Guides de jeu
 
+* [Astuces pour améliorer vos runs d’entrainements](https://yamakyu.notion.site/Astuces-pour-am-liorer-vos-runs-d-entrainements-193b1daa914b800ba7a6deb94334d853)
+
 * [Comprendre le fonctionnement des skills](https://www.notion.so/Comprendre-le-fonctionnement-des-skills-17d5f5610f1d80b3b297cd1ab77769f3?pvs=21)
 
 * [Comment "bien" choisir les skills dans Umamusume ?](https://yamakyu.notion.site/Comment-bien-choisir-ses-skills-15fb1daa914b80d79dbbcd867ef1f245)
@@ -38,5 +40,3 @@ Coming ~~Soon~~ eventually
 * [Trouver le chemin de Umamusume](https://www.notion.so/Trouver-le-chemin-de-Umamusume-1195f5610f1d804ca441f36ab4e44a13?pvs=21)
 
 * [Générer un code de transfert](https://www.notion.so/G-n-rer-un-code-de-transfert-11a5f5610f1d807c9367d749bb7fc2b9?pvs=21)
-
-[Sans titre](Sans%20titre%201195f5610f1d811ea5e4ca35465e8143.csv)
