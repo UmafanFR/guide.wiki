@@ -17,7 +17,7 @@ Coming ~~Soon~~ eventually
 
 * [Champion's Meeting et League of Heroes : le PvP compétitif mensuel](https://yamakyu.notion.site/Champion-s-Meeting-et-League-of-Heroes-PvP-comp-titif-mensuel-188b1daa914b80ae916ccc21b74096c3/)
 
-> * Évènement PvP ce mois-ci : **League of Heroes - 16 février 2025 - Nakayama 1200m** → [Aide à la préparation](https://yamakyu.notion.site/League-of-Heroes-16-F-vrier-2025-Nakayama-1200m-Sprinters-Stakes-186b1daa914b80678dd8c2fcecbbe4df/)
+> * Évènement PvP ce mois-ci : **Champion's Meeting - 25 mars 2025 - Hanshin 1600m** → Aide à la préparation à venir
 
 ## Modding
 
