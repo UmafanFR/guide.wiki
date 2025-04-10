@@ -17,8 +17,8 @@
 
 * [Champion's Meeting et League of Heroes : le PvP compétitif mensuel](https://yamakyu.notion.site/Champion-s-Meeting-et-League-of-Heroes-PvP-comp-titif-mensuel-188b1daa914b80ae916ccc21b74096c3/)
 
-> * Évènement PvP ce mois-ci : **Champion's Meeting - 25 mars 2025 - Hanshin 1600m** → [Aide à la préparation](https://yamakyu.notion.site/Champion-s-Meeting-25-Mars-2025-Hanshin-1600m-Oka-Sho-1a9b1daa914b80f2a6a0ce54c631c085)
-> * Évènement PvP à suivre : Champion's Meeting - 23 Avril 2025 - Kyoto 3200m → [Aide à la préparation](https://yamakyu.notion.site/Champion-s-Meeting-Fin-Avril-2025-Kyoto-3200m-Tenno-Sho-Haru-1acb1daa914b80c480a9d0e2a1ae275e)
+> * Évènement PvP ce mois-ci : **Champion's Meeting - 23 Avril 2025 - Kyoto 3200m** → [Aide à la préparation](https://yamakyu.notion.site/Champion-s-Meeting-Fin-Avril-2025-Kyoto-3200m-Tenno-Sho-Haru-1acb1daa914b80c480a9d0e2a1ae275e)
+> * Évènement PvP à suivre : League of Heroes - Fin Mai 2025 - Ooi 2000m (aide à la préparation à venir)
 
 * [Comment comparer des cartes support ?](https://yamakyu.notion.site/Aide-pour-comparer-les-cartes-support-1b9b1daa914b800fb308dc61b8b6a5c1)
 
