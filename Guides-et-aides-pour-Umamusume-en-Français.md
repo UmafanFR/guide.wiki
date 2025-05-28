@@ -1,5 +1,5 @@
 ![guides umamusume en français](https://i.imgur.com/b7b8p1j.jpeg)
-(vous pouvez nous rejoindre sur ce [serveur Discord Umamusume Francophone](https://discord.gg/SXRsAFH9JU))
+(vous pouvez nous rejoindre sur ce [serveur Discord Umamusume Francophone](https://discord.gg/kuKGHzgjv5))
 
 ## Guides de scénarios
 
@@ -17,8 +17,7 @@
 
 * [Champion's Meeting et League of Heroes : le PvP compétitif mensuel](https://yamakyu.notion.site/Champion-s-Meeting-et-League-of-Heroes-PvP-comp-titif-mensuel-188b1daa914b80ae916ccc21b74096c3/)
 
-> * Évènement PvP ce mois-ci : **Champion's Meeting - 23 Avril 2025 - Kyoto 3200m** → [Aide à la préparation](https://yamakyu.notion.site/Champion-s-Meeting-Fin-Avril-2025-Kyoto-3200m-Tenno-Sho-Haru-1acb1daa914b80c480a9d0e2a1ae275e)
-> * Évènement PvP à suivre : League of Heroes - Fin Mai 2025 - Ooi 2000m (aide à la préparation à venir)
+> * Évènement PvP ce mois-ci : **Champion's Meeting - fin Juin 2025 - Tokyo 2400m** (aide à la préparation à venir)
 
 * [Comment comparer des cartes support ?](https://yamakyu.notion.site/Aide-pour-comparer-les-cartes-support-1b9b1daa914b800fb308dc61b8b6a5c1)
 
