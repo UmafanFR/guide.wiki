@@ -17,7 +17,8 @@
 
 * [Champion's Meeting et League of Heroes : le PvP compétitif mensuel](https://yamakyu.notion.site/Champion-s-Meeting-et-League-of-Heroes-PvP-comp-titif-mensuel-188b1daa914b80ae916ccc21b74096c3/)
 
-> * Évènement PvP ce mois-ci : **Champion's Meeting - fin Juin 2025 - Tokyo 2400m** (aide à la préparation à venir)
+> * Évènement PvP ce mois-ci : **Champion's Meeting - 21 Juin 2025 - Tokyo 2400m** (aide à la préparation à venir)
+> * À SUIVRE : **Champion's Meeting - fin juillet 2025 - Hanshin 2200m** (aide à la préparation à venir)
 
 * [Comment comparer des cartes support ?](https://yamakyu.notion.site/Aide-pour-comparer-les-cartes-support-1b9b1daa914b800fb308dc61b8b6a5c1)
 
